@@ -188,7 +188,7 @@ O sistema verifica que não existe um browser game com aquele determinado nome e
 <img src="./Diagrama4.png" alt="Prototipo de Tela"/>;
 
 ## 12.4. Cadastrar um Browser Game
-<img src="./Diagrama5.png" alt="Prototipo de Tela"/>;
+<img src="../Diagrama5.png" alt="Prototipo de Tela"/>;
 
 
 
